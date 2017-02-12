@@ -1,1 +1,1 @@
-[Bookmark](Bookmark)
+[Bookmarks](Bookmarks)
