@@ -9,5 +9,6 @@ Objective:
 * GUI with no coding (only copy/paste of urls or embed codes), mouse, pen and finger input (no keyboard input)
 * Have a code editor base, allowing extension: html document allowing to resize a div come to enrich the editor
 * MUST be able to be loaded by any HTML page, discover document, adapt it to open to editor functions
-* This version, at CSS level, start with browser's default and allow to define one font for the whole document 
+* MUST be able to be loaded by any HTML page, without exposing the GUI
+* This version, at CSS level, start with browser's default and allow to define one font for the whole document
 
