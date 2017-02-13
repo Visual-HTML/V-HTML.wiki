@@ -20,5 +20,10 @@ Behavior on Chrome:
 
 The fact that both use different tags to generate new lines don't cause to review current editor solution.
 current editor principle: I can state/replace a p tag to an h1, I can state/replace a div tag to a h1
+
 For Chrome some processing may be needed to deal with a begin typing or begin with enter.
-//TODO: in the document this element is a text:
+//TODO: in the document this element is a text with data to process in order to surround it by div/p/... 
+
+As is beginning for both with a body set to contentEditable do not disturb the tag support and more important scripting.  I can add an input element add some code to the clicked event.
+
+This difference in generated code will strengthen the assumptions made for functionalities.
