@@ -1,7 +1,7 @@
 Welcome to the V-HTML wiki!
 
 Current base: http://www.w3.org/TR/html51/
-Current runtime: Windows IE10 ; Windows Chrome v56 ; iOS Safari
+Current runtime: Windows IE10 ; Windows Chrome v56 ; iOS10 Safari
 
 Objective:
 
