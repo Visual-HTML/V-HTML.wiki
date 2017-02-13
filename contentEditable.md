@@ -1,0 +1,24 @@
+contentEditable="yes" set on the body [20170213-IE-contentEditable.html](https://visual-html.github.io/V-HTML/20170213-IE-contentEditable.html)
+
+[5.6.1. Making document regions editable: The contenteditable content attribute](https://www.w3.org/TR/html51/editing.html#making-document-regions-editable-the-contenteditable-content-attribute)
+
+
+Behavior on Windows IE10: 
+* open a blank web page, cursor blinking, 
+* the cursor blinking ready to type something
+* default tag is a p element and each return close the p and begin a new one
+* shift+enter introduce a br element
+
+
+Behavior on Chrome:
+* open a blank web page, you need to click on the workspace to get the cursor blinking
+* then it become complex: they use div element, but empty div element do not show, you need something in it, so they use br element within each line, beginning typing or pressing enter change the document content
+* each time you press enter you get a new line (div+br) 
+* if you start typing, it's a text surrounded by no tag, followed with div elements
+* if you press enter (at start) you get 2 divs, focus/editing the second div
+* shift+enter introduce a br
+
+The fact that both use different tags to generate new lines don't cause to review current editor solution.
+current editor principle: I can state/replace a p tag to an h1, I can state/replace a div tag to a h1
+For Chrome some processing may be needed to deal with a begin typing or begin with enter.
+//TODO: in the doe
