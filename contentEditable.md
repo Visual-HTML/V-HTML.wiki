@@ -21,4 +21,4 @@ Behavior on Chrome:
 The fact that both use different tags to generate new lines don't cause to review current editor solution.
 current editor principle: I can state/replace a p tag to an h1, I can state/replace a div tag to a h1
 For Chrome some processing may be needed to deal with a begin typing or begin with enter.
-//TODO: in the doe
+//TODO: in the document this element is a text:
