@@ -26,4 +26,4 @@ For Chrome some processing may be needed to deal with a begin typing or begin wi
 
 As is beginning for both with a body set to contentEditable do not disturb the tag support and more important scripting.  I can add an input element add some code to the clicked event.
 
-This difference in generated code will strengthen the assumptions made for functionalities.
+This difference in generated code will strengthen the assumptions made for editor's functionalities.
