@@ -14,14 +14,23 @@
 > CSS Device Adaptation Module Level 1, W3C Working Draft, 29 March 2016
 [https://www.w3.org/TR/css-device-adapt/](https://www.w3.org/TR/css-device-adapt/)
 
->
-[]()
+> w3schools.com
+[https://www.w3schools.com/](https://www.w3schools.com/)
 
->
-[]()
+> jQuery
+[http://jquery.com/](http://jquery.com/)
 
->
-[]()
+> jQuery UI
+[http://jqueryui.com/](http://jqueryui.com/)
+
+> jQuery Mobile
+[http://jquerymobile.com/](http://jquerymobile.com/)
+
+> Bootstrap
+[http://getbootstrap.com/](http://getbootstrap.com/)
+
+> Adobe Dreamweaver CC
+[https://helpx.adobe.com/dreamweaver.html](https://helpx.adobe.com/dreamweaver.html)
 
 # HTML/XHTML Reference
 > This section describes the HTML and XHTML elements supported by Internet Explorer 10 and Windows Store apps.
