@@ -1,4 +1,4 @@
-# HTML 5.1
+# HTML
 > HTML 5.1, W3C Recommendation, 1 November 2016
 [http://www.w3.org/TR/html/](http://www.w3.org/TR/html/)
 
