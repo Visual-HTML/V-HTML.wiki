@@ -1,6 +1,6 @@
 # HTML 5.1
 > W3C Recommendation, 1 November 2016
-[http://www.w3.org/TR/html51/](http://www.w3.org/TR/html51/)
+[http://www.w3.org/TR/html/](http://www.w3.org/TR/html/)
 
 > W3C DOM4, W3C Recommendation 19 November 2015
 [https://www.w3.org/TR/dom/](https://www.w3.org/TR/dom/)
