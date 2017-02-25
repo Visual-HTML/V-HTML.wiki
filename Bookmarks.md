@@ -2,6 +2,9 @@
 > HTML 5.1, W3C Recommendation, 1 November 2016
 [http://www.w3.org/TR/html/](http://www.w3.org/TR/html/)
 
+> HTML5, A vocabulary and associated APIs for HTML and XHTML, W3C Recommendation 28 October 2014
+[https://www.w3.org/TR/html5/single-page.html](https://www.w3.org/TR/html5/single-page.html)
+
 > W3C DOM4, W3C Recommendation 19 November 2015
 [https://www.w3.org/TR/dom/](https://www.w3.org/TR/dom/)
 
@@ -13,9 +16,6 @@
 
 > CSS Device Adaptation Module Level 1, W3C Working Draft, 29 March 2016
 [https://www.w3.org/TR/css-device-adapt/](https://www.w3.org/TR/css-device-adapt/)
-
-> W3C DOM4
-[https://www.w3.org/TR/dom/](https://www.w3.org/TR/dom/)
 
 > w3schools.com
 [https://www.w3schools.com/](https://www.w3schools.com/)
