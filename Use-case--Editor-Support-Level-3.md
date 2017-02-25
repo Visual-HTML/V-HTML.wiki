@@ -9,3 +9,7 @@
 - compute resource urls
 
 - make resources local, get resources and store them within the document.?????
+
+- save document
+
+[-declare as starter code...
