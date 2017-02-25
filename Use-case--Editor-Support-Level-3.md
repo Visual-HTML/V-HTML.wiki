@@ -4,4 +4,8 @@
 
 - click on get code from url : type/paste url : http://getbootstrap.com/examples/cover/
 
-...? next
+- get head/body content
+
+- compute resource urls
+
+- make resources local, get resources and store them within the document.?????
