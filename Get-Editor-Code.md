@@ -1,7 +1,7 @@
-Code needed in a document folder.
+If you get on this page it mean that editor script is missing for that document.
 
-> [https://raw.githubusercontent.com/Visual-HTML/V-HTML/master/VH2017.js](VH2017.js)
+Download:
+//TODO: serve vh2017.js for local cop url
 
-Click this link and save it near your document.
-
-Use local copy of editor file.
+Save As:
+this code file near your document (in the same folder), refresh document and click "Get Editor"
