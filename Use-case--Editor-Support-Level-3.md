@@ -12,4 +12,5 @@
 
 - save document
 
-[-declare as starter code...
+[-declare as starter code...: this level 3 processing (editor's logic processing)
+Level 1 version : a file such as bootstrap sample starter page: original source code was modified to enable file editor (reference vh20.js), and to enable file transit between non predefined location.
