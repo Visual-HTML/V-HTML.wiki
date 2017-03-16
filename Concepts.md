@@ -31,7 +31,8 @@ Document can be saved [local to the machine] on a web served location
 
 Save As on all browsers download a copy of the editor (with extra-code needed for those files) ! After this action, document isn't html anymore (it's a variant code)
 At this time, only IE is able to save a normative form of the file.
-see. File Authoring Cycle
+see: File Authoring Cycle
+see:  [Save As.../Save page as...](https://github.com/Visual-HTML/V-HTML/wiki/Save-As...)
 
 ***
 
@@ -40,5 +41,6 @@ see. File Authoring Cycle
 ***
 
 ***
+
 
 
