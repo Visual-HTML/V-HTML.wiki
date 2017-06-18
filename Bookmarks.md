@@ -42,6 +42,8 @@
 # Apple Developer
 > Guides and Sample Code
 [https://developer.apple.com/library/content/navigation/index.html?filter=safari](https://developer.apple.com/library/content/navigation/index.html?filter=safari)
+> Apple Developer Documentation
+[https://developer.apple.com/documentation](https://developer.apple.com/documentation)
 
 # MDN- Mozilla Developer Network
 > Shared knowledge for the Open Web
