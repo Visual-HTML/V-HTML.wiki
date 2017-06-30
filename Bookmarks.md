@@ -39,6 +39,10 @@
 > This section describes the HTML and XHTML elements supported by Internet Explorer 10 and Windows Store apps.
 [https://msdn.microsoft.com/en-us/library/hh772960(v=vs.85).aspx](https://msdn.microsoft.com/en-us/library/hh772960(v=vs.85).aspx)
 
+# MS JS REF
+> JavaScript is a scripting language that can be embedded in web pages and other applications.
+[https://docs.microsoft.com/en-us/scripting/javascript/javascript-language-reference](JavaScript Language Reference)
+
 # Apple Developer
 > Guides and Sample Code
 [https://developer.apple.com/library/content/navigation/index.html?filter=safari](https://developer.apple.com/library/content/navigation/index.html?filter=safari)
