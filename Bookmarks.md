@@ -17,6 +17,9 @@
 > CSS Device Adaptation Module Level 1, W3C Working Draft, 29 March 2016
 [https://www.w3.org/TR/css-device-adapt/](https://www.w3.org/TR/css-device-adapt/)
 
+> HTML 2.0 
+[https://tools.ietf.org/html/rfc1866](https://tools.ietf.org/html/rfc1866)
+
 > w3schools.com
 [https://www.w3schools.com/](https://www.w3schools.com/)
 
