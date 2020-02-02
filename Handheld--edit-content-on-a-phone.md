@@ -7,6 +7,7 @@ REM: VH20 is the system code (so a lot of codes found at this time (Jan 2020) is
 Designer code: is all what manage the HTML code within the browsing context, initialization, layout, panels space, a designer code can be 
 
 non-visual: keystrokes drive design (notepad)
+
 visual: a panel that allow to bold, underline...
 
 Handheld can lead to a designer logic in block, I add/remove content as block, selecting a block can make anchors appearing allowing to remove
